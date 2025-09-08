@@ -1,0 +1,128 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nandi\\OneDrive\\WiproTraining\\Day6\\Project1\\AgentProject.Models\\AgentProjectModels\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2AC9B11E-0221-496F-8B37-5EABE07DB3C7}|..\\..\\AgentProject.Dao\\AgentProject.Dao\\AgentProject.Dao.csproj|c:\\users\\nandi\\onedrive\\wiprotraining\\day6\\project1\\agentproject.dao\\agentproject.dao\\iagentdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2605C615-130E-4715-8742-A4B2B28BD264}|..\\..\\AgentProject.Exceptions\\AgentProject.Exceptions\\AgentProject.Exceptions.csproj|c:\\users\\nandi\\onedrive\\wiprotraining\\day6\\project1\\agentproject.exceptions\\agentproject.exceptions\\agentexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D5397A4-8C1A-4BF0-AC1D-E328DE4D3047}|AgentProjectModels\\AgentProjectModels.csproj|c:\\users\\nandi\\onedrive\\wiprotraining\\day6\\project1\\agentproject.models\\agentprojectmodels\\agentprojectmodels\\agent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D5397A4-8C1A-4BF0-AC1D-E328DE4D3047}|AgentProjectModels\\AgentProjectModels.csproj|solutionrelative:agentprojectmodels\\agent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36AEBAFF-BDA9-427B-A601-6D7D02530A11}|..\\..\\AgentProject.Bal\\AgentProject.Bal\\AgentProject.Bal.csproj|c:\\users\\nandi\\onedrive\\wiprotraining\\day6\\project1\\agentproject.bal\\agentproject.bal\\agentbal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CCD6505-0718-4292-82EC-4B949588D444}|..\\..\\AgentProject.MainOne\\AgentProject.MainOne\\AgentProject.MainOne.csproj|c:\\users\\nandi\\onedrive\\wiprotraining\\day6\\project1\\agentproject.mainone\\agentproject.mainone\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AC9B11E-0221-496F-8B37-5EABE07DB3C7}|..\\..\\AgentProject.Dao\\AgentProject.Dao\\AgentProject.Dao.csproj|c:\\users\\nandi\\onedrive\\wiprotraining\\day6\\project1\\agentproject.dao\\agentproject.dao\\agentdaoimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|AgentProjectModels||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Agent.cs",
+              "DocumentMoniker": "C:\\Users\\nandi\\OneDrive\\WiproTraining\\Day6\\Project1\\AgentProject.Models\\AgentProjectModels\\AgentProjectModels\\Agent.cs",
+              "RelativeDocumentMoniker": "AgentProjectModels\\Agent.cs",
+              "ToolTip": "C:\\Users\\nandi\\OneDrive\\WiproTraining\\Day6\\Project1\\AgentProject.Models\\AgentProjectModels\\AgentProjectModels\\Agent.cs",
+              "RelativeToolTip": "AgentProjectModels\\Agent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T10:29:53.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AgentProjectModels",
+              "DocumentMoniker": "C:\\Users\\nandi\\OneDrive\\WiproTraining\\Day6\\Project1\\AgentProject.Models\\AgentProjectModels\\AgentProjectModels\\AgentProjectModels.csproj",
+              "RelativeDocumentMoniker": "AgentProjectModels\\AgentProjectModels.csproj",
+              "ToolTip": "C:\\Users\\nandi\\OneDrive\\WiproTraining\\Day6\\Project1\\AgentProject.Models\\AgentProjectModels\\AgentProjectModels\\AgentProjectModels.csproj",
+              "RelativeToolTip": "AgentProjectModels\\AgentProjectModels.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-07-26T11:46:20.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nandi\\OneDrive\\WiproTraining\\Day6\\Project1\\AgentProject.MainOne\\AgentProject.MainOne\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\AgentProject.MainOne\\AgentProject.MainOne\\Program.cs",
+              "ToolTip": "C:\\Users\\nandi\\OneDrive\\WiproTraining\\Day6\\Project1\\AgentProject.MainOne\\AgentProject.MainOne\\Program.cs",
+              "RelativeToolTip": "..\\..\\AgentProject.MainOne\\AgentProject.MainOne\\Program.cs",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAIwAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T11:38:13.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AgentBal.cs",
+              "DocumentMoniker": "C:\\Users\\nandi\\OneDrive\\WiproTraining\\Day6\\Project1\\AgentProject.Bal\\AgentProject.Bal\\AgentBal.cs",
+              "RelativeDocumentMoniker": "..\\..\\AgentProject.Bal\\AgentProject.Bal\\AgentBal.cs",
+              "ToolTip": "C:\\Users\\nandi\\OneDrive\\WiproTraining\\Day6\\Project1\\AgentProject.Bal\\AgentProject.Bal\\AgentBal.cs",
+              "RelativeToolTip": "..\\..\\AgentProject.Bal\\AgentProject.Bal\\AgentBal.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAA9wAUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T11:22:03.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AgentDaoImpl.cs",
+              "DocumentMoniker": "C:\\Users\\nandi\\OneDrive\\WiproTraining\\Day6\\Project1\\AgentProject.Dao\\AgentProject.Dao\\AgentDaoImpl.cs",
+              "RelativeDocumentMoniker": "..\\..\\AgentProject.Dao\\AgentProject.Dao\\AgentDaoImpl.cs",
+              "ToolTip": "C:\\Users\\nandi\\OneDrive\\WiproTraining\\Day6\\Project1\\AgentProject.Dao\\AgentProject.Dao\\AgentDaoImpl.cs",
+              "RelativeToolTip": "..\\..\\AgentProject.Dao\\AgentProject.Dao\\AgentDaoImpl.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAmwBoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T10:47:49.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IAgentDao.cs",
+              "DocumentMoniker": "C:\\Users\\nandi\\OneDrive\\WiproTraining\\Day6\\Project1\\AgentProject.Dao\\AgentProject.Dao\\IAgentDao.cs",
+              "RelativeDocumentMoniker": "..\\..\\AgentProject.Dao\\AgentProject.Dao\\IAgentDao.cs",
+              "ToolTip": "C:\\Users\\nandi\\OneDrive\\WiproTraining\\Day6\\Project1\\AgentProject.Dao\\AgentProject.Dao\\IAgentDao.cs",
+              "RelativeToolTip": "..\\..\\AgentProject.Dao\\AgentProject.Dao\\IAgentDao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T10:48:31.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AgentException.cs",
+              "DocumentMoniker": "C:\\Users\\nandi\\OneDrive\\WiproTraining\\Day6\\Project1\\AgentProject.Exceptions\\AgentProject.Exceptions\\AgentException.cs",
+              "RelativeDocumentMoniker": "..\\..\\AgentProject.Exceptions\\AgentProject.Exceptions\\AgentException.cs",
+              "ToolTip": "C:\\Users\\nandi\\OneDrive\\WiproTraining\\Day6\\Project1\\AgentProject.Exceptions\\AgentProject.Exceptions\\AgentException.cs",
+              "RelativeToolTip": "..\\..\\AgentProject.Exceptions\\AgentProject.Exceptions\\AgentException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T10:44:54.965Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

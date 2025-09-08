@@ -1,0 +1,6 @@
+C:\Users\nandi\OneDrive\WiproTraining\Day6\Project1\AgentProject.Exceptions\AgentProject.Exceptions\bin\Debug\AgentProject.Exceptions.dll
+C:\Users\nandi\OneDrive\WiproTraining\Day6\Project1\AgentProject.Exceptions\AgentProject.Exceptions\bin\Debug\AgentProject.Exceptions.pdb
+C:\Users\nandi\OneDrive\WiproTraining\Day6\Project1\AgentProject.Exceptions\AgentProject.Exceptions\obj\Debug\AgentProject.Exceptions.csproj.AssemblyReference.cache
+C:\Users\nandi\OneDrive\WiproTraining\Day6\Project1\AgentProject.Exceptions\AgentProject.Exceptions\obj\Debug\AgentProject.Exceptions.csproj.CoreCompileInputs.cache
+C:\Users\nandi\OneDrive\WiproTraining\Day6\Project1\AgentProject.Exceptions\AgentProject.Exceptions\obj\Debug\AgentProject.Exceptions.dll
+C:\Users\nandi\OneDrive\WiproTraining\Day6\Project1\AgentProject.Exceptions\AgentProject.Exceptions\obj\Debug\AgentProject.Exceptions.pdb

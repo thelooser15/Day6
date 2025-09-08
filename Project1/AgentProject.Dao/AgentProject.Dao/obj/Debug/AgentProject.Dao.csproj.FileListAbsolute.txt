@@ -1,0 +1,9 @@
+C:\Users\nandi\OneDrive\WiproTraining\Day6\Project1\AgentProject.Dao\AgentProject.Dao\obj\Debug\AgentProject.Dao.csproj.AssemblyReference.cache
+C:\Users\nandi\OneDrive\WiproTraining\Day6\Project1\AgentProject.Dao\AgentProject.Dao\obj\Debug\AgentProject.Dao.csproj.CoreCompileInputs.cache
+C:\Users\nandi\OneDrive\WiproTraining\Day6\Project1\AgentProject.Dao\AgentProject.Dao\bin\Debug\AgentProject.Dao.dll
+C:\Users\nandi\OneDrive\WiproTraining\Day6\Project1\AgentProject.Dao\AgentProject.Dao\bin\Debug\AgentProject.Dao.pdb
+C:\Users\nandi\OneDrive\WiproTraining\Day6\Project1\AgentProject.Dao\AgentProject.Dao\bin\Debug\AgentProjectModels.dll
+C:\Users\nandi\OneDrive\WiproTraining\Day6\Project1\AgentProject.Dao\AgentProject.Dao\bin\Debug\AgentProjectModels.pdb
+C:\Users\nandi\OneDrive\WiproTraining\Day6\Project1\AgentProject.Dao\AgentProject.Dao\obj\Debug\AgentPro.50662BCC.Up2Date
+C:\Users\nandi\OneDrive\WiproTraining\Day6\Project1\AgentProject.Dao\AgentProject.Dao\obj\Debug\AgentProject.Dao.dll
+C:\Users\nandi\OneDrive\WiproTraining\Day6\Project1\AgentProject.Dao\AgentProject.Dao\obj\Debug\AgentProject.Dao.pdb
